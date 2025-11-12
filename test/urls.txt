@@ -1,0 +1,3 @@
+https://getcomposer.org/c
+-------------------------------------
+frameworks:Laravel,Symfony,CodeIgniter,CakePHP,Laminas (antes Zend Framework),FuelPHP
